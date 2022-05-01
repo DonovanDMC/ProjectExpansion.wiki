@@ -11,7 +11,7 @@ The first 3 tiers can be converted from ProjectE's collectors.
 <hr>
 
 ### Normal
-Apart from the first and last ones, the recipe for each is the previous tier + the matter of the next tier, and the last one substitutes any matter for a final star shard.
+Apart from the first and last ones, the recipe for each is the previous tier + the [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel) of the next tier, and the last one substitutes any [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel) for a [final star shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star-shard).
 
 <img src="https://user-images.githubusercontent.com/17226394/166142457-14f0386b-cf45-4cae-bf0f-390e23cd7936.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142478-6f5dcb00-6fc1-4711-93c1-088cd118d6ea.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142489-d0918547-5b96-4b73-b6e3-45cbd71c5352.png" width="30%">
 <hr>
