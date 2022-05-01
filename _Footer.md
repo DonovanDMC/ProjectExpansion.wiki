@@ -1,0 +1,1 @@
+<a href="https://github.com/DonovanDMC/ProjectExpansion/issues/new">Open An Issue</a> | <a href="https://github.com/DonovanDMC/ProjectExpansion/releases">Releases</a> | <a href="https://www.curseforge.com/minecraft/mc-mods/project-expansion">CurseForge</a> | <a href="https://modrinth.com/mod/project-expansion">Modrinth</a>
