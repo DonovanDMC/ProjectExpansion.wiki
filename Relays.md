@@ -1,0 +1,16 @@
+The same as ProjectE's relays, but with more tiers.
+<img src="https://user-images.githubusercontent.com/17226394/166142756-a3be60df-75b2-47bb-af15-007788721cfc.png" width="75%">
+<hr>
+
+## Crafting
+### Conversions
+The first 3 tiers can be converted from ProjectE's relays.
+
+<img src="https://user-images.githubusercontent.com/17226394/166142772-aa833f4e-4188-40ba-a920-18e281a1a606.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142775-8ebfe62e-b435-4eaf-84d8-72186672e46b.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142778-97561b6c-ffa9-4b22-ad09-7da791107abd.png" width="30%">
+<hr>
+
+### Normal
+Apart from the first (accepts any glass) and last ones, the recipe for each is the previous tier + the matter of the next tier, and the last one substitutes any matter for a final star shard.
+
+<img src="https://user-images.githubusercontent.com/17226394/166142848-5088123e-48e7-44d3-b884-9ae22c6b682a.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142852-f6679641-ec5f-4013-aa15-3a1487d892da.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142865-08c99070-98b6-494a-b2b9-ed843d4745ce.png" width="30%">
+<hr>
