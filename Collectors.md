@@ -5,7 +5,7 @@ Similar to ProjectE's collectors: passively generates emc & distributes it into 
 
 ## Crafting
 ### Conversions
-The first 3 tiers can be converted from ProjectE's relays.
+The first 3 tiers can be converted from ProjectE's collectors.
 
 <img src="https://user-images.githubusercontent.com/17226394/166142246-8562b7bb-c9e7-4d67-8363-4030c2b93d0c.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142261-ece51589-ac76-401d-ab3d-a95a40f01ab8.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142291-d13dc578-aaf6-49f6-9421-7e8db2c789d4.png" width="30%">
 <hr>
