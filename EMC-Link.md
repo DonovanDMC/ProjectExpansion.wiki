@@ -5,7 +5,7 @@ A very useful block. These can be used to import both emc & items, and export it
 
 ## Importing EMC
 
-To import emc, simply place a block that generates emc nearby. All 6 sides work.
+To import emc, simply place a block that generates emc nearby. All 6 sides work. (shown: [Collectors](https://github.com/DonovanDMC/ProjectExpansion/wiki/Collectors))
 
 <img src="https://user-images.githubusercontent.com/17226394/166133106-32d3a0e9-55c8-41bc-9030-dd784f41374c.png" width="75%">
 <hr>
