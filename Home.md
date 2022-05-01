@@ -1,1 +1,1 @@
-Yes
+See the sidebar for navigation, and the footer for some quick links.
