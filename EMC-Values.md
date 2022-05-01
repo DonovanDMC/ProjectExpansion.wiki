@@ -5,8 +5,8 @@ By default, emc values are shortened to something like "1 Million", "5 Trillion"
 
 <img src="https://user-images.githubusercontent.com/17226394/166143891-500b07db-2eb0-4c04-b072-3be620fbf409.png" width="80%">
 <hr>
-This also works with the [emc display](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Display).
 
+This also works with the [emc display](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Display).
 
 <img src="https://user-images.githubusercontent.com/17226394/166143910-097234fe-7c15-4dd8-b2b9-ad9a873d7b2e.png" width="80%">
 
