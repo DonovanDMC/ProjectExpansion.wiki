@@ -1,10 +1,10 @@
 ## Matter
-We have various types of our own matter, which can be used in crafting recipes to tier up your existing collectors, relays, etc. The original matters from ProjectE are also used in some recipes.
+We have various types of our own matter, which can be used in crafting recipes to tier up your existing [collectors](https://github.com/DonovanDMC/ProjectExpansion/wiki/Collectors), [relays](https://github.com/DonovanDMC/ProjectExpansion/wiki/Relays), etc. The original matters from ProjectE are also used in some recipes.
 
 <img src="https://user-images.githubusercontent.com/17226394/166140890-27198e87-b186-431b-a8c5-271cbd1a6b24.png" width="45%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166140459-f178f5df-28b9-4245-82ca-bb595d8784a3.png" width="45%">
 
 ### Crafting Matter
-Crafting requires both 3 pieces of matter of the previous tier (red matter from ProjectE for magenta), and 6 fuel of the previous tier (aeternalis fuel from ProjectE for magenta).
+Crafting requires both 3 pieces of [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter) of the previous tier (red matter from ProjectE for magenta), and 6 [fuel](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#fuel) of the previous tier (aeternalis fuel from ProjectE for magenta).
 
 <img src="https://user-images.githubusercontent.com/17226394/166140571-8a860668-e605-4200-bb91-20a9ac2aa12a.png" width="45%">&nbsp;
 <img src="https://user-images.githubusercontent.com/17226394/166140580-f25fd761-c627-4363-9da0-399addefd7e3.png" width="45%">
