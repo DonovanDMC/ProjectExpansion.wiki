@@ -1,5 +1,3 @@
-# Management Commands
-
 ## Command List
 We have several commands to help with managing player emc and knowledge.
 
