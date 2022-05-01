@@ -38,19 +38,6 @@ To clear the export item, right click while crouching. The current export item m
 <hr>
 
 ## Crafting
-Each different tier has a different limitation for emc/items.
+Each different tier has a different limitation for emc/items. Apart from the first and last ones, the recipe for each is the previous tier + the matter of the next tier, and the last one substitutes any matter for a final star shard.
 
-### Tier 1
-This tier uses transmutation tablets in place of matter.
-
-<img src="https://user-images.githubusercontent.com/17226394/166139093-69eee385-4782-44b4-8fff-db7c20b671a9.png" width="75%">
-
-### Tier 2-15
-These tiers use the matter of the previous tier. The first 2 use matter from ProjectE, the rest from this mod.
-
-<img src="https://user-images.githubusercontent.com/17226394/166139126-7373a348-a1d6-416e-9dd0-913f07f8cca4.png" width="75%">
-
-### Tier 16
-This tier uses final star shards.
-
-<img src="https://user-images.githubusercontent.com/17226394/166139160-8e670b8b-2ea1-436d-a39c-5261d54da432.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/166139093-69eee385-4782-44b4-8fff-db7c20b671a9.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166139126-7373a348-a1d6-416e-9dd0-913f07f8cca4.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166139160-8e670b8b-2ea1-436d-a39c-5261d54da432.png" width="30%">
