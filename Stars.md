@@ -4,7 +4,7 @@ An expansion upon ProjectE's Klien stars, Magnum & Colossal.
 <hr>
 
 ## Final Star
-Currently unused, planned to be a future crafting ingredient.
+Currently unused, planned to be a future crafting ingredient. The final star is by far the most expensive item in the mod.
 
 <img src="https://user-images.githubusercontent.com/17226394/166143609-fe16b914-586f-4736-b9cf-6205c21a3ca1.png" width="75%">
 <hr>
