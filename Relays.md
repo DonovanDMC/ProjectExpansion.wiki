@@ -10,7 +10,7 @@ The first 3 tiers can be converted from ProjectE's relays.
 <hr>
 
 ### Normal
-Apart from the first (accepts any glass) and last ones, the recipe for each is the previous tier + the matter of the next tier, and the last one substitutes any matter for a final star shard.
+Apart from the first (accepts any glass) and last ones, the recipe for each is the previous tier + the [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel) of the next tier, and the last one substitutes any matter for a [final star shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Final-Star).
 
-<img src="https://user-images.githubusercontent.com/17226394/166142848-5088123e-48e7-44d3-b884-9ae22c6b682a.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142852-f6679641-ec5f-4013-aa15-3a1487d892da.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142865-08c99070-98b6-494a-b2b9-ed843d4745ce.png" width="30%">
+<img src="https://user-images.githubusercontent.com/17226394/166142940-997bb43d-3255-4247-9388-86e6dc883e12.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142852-f6679641-ec5f-4013-aa15-3a1487d892da.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142865-08c99070-98b6-494a-b2b9-ed843d4745ce.png" width="30%">
 <hr>
