@@ -3,6 +3,7 @@ These passively generate emc, once every second. This can be changed to any amou
 <hr>
 
 ## Crafting
+Each different tier has a different generation rate. The values are based on "some factorial shit or something", you can see the code for it [here](https://github.com/DonovanDMC/ProjectExpansion/blob/daf0f696f575ff30711baa7ea46e8ccb07c82df8/src/main/java/cool/furry/mc/forge/projectexpansion/util/Matter.java#L113-L126).
 
 The recipes for power flowers are pretty straight forward. They take an emc link, 2 compressed collectors & 6 relays all of the same tier.
 
