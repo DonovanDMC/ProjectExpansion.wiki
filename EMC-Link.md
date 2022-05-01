@@ -1,5 +1,3 @@
-# EMC Link
-
 A very useful block. These can be used to import both emc & items, and export items.
 
 <img src="https://user-images.githubusercontent.com/17226394/166133017-e551a816-ee8b-46e4-916b-0d8c2dd6c84d.png" width="75%">
