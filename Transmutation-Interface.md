@@ -13,6 +13,6 @@ They are not limited in export/import speed, or the number of exported items. Th
 <hr>
 
 ## Crafting
-There is only a single block, no tiers.
+There is only a single block, no tiers. This takes 4 final [emc links](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Link), 4 energy condener mk2, and a [final star shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star-shard). 
 
 <img src="https://user-images.githubusercontent.com/17226394/166191391-85fe45ae-b919-438d-8de5-1a84f5bbaa62.png" width="75%">
