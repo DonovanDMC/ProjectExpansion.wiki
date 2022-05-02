@@ -13,6 +13,6 @@ They are not limited in export/import speed, or the number of exported items. Th
 <hr>
 
 ## Crafting
-There is only a single block, no tiers. This is a temporary recipe and WILL change in the future.
+There is only a single block, no tiers.
 
-<img src="https://user-images.githubusercontent.com/17226394/166140234-ebcd1bdc-e5d3-4e77-9e53-6508f4bb09ed.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/166191391-85fe45ae-b919-438d-8de5-1a84f5bbaa62.png" width="75%">
