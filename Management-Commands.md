@@ -13,8 +13,6 @@ You can set a players emc as a player, as well as from console/command blocks. A
 ## Get EMC
 <img src="https://user-images.githubusercontent.com/17226394/166138339-22d34d12-bad4-418a-938f-93efb6653b26.png" width="75%">
 
-<img src="https://user-images.githubusercontent.com/17226394/166138106-fbb16a2a-75ae-45ee-8605-d965e83d0f13.png" width="75%">
-
 ## Add EMC
 This will add the given value to the player's emc.
 
