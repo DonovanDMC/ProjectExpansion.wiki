@@ -23,7 +23,7 @@ This will add the given value to the player's emc.
 ## Remove EMC
 This will remove the given value from the player's emc.
 
-<img src="https://user-images.githubusercontent.com/17226394/166138478-9497d936-9e99-4596-b2c2-6d96e2580b3b.png)" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/166138478-9497d936-9e99-4596-b2c2-6d96e2580b3b.png" width="75%">
 
 ## Learn Knowledge
 Any item with an emc value can be added to a player's knowledge via this.
