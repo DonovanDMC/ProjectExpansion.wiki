@@ -7,7 +7,7 @@ Simply connect it to your system with whatever your mod uses (a storage bus for 
 
 ## Limits
 
-They are not limited in export/import speed, or the number of exported items. The only restriction on the number of items they can output is the 32 bit integer limit, and this is well over 2 Billion, and unavoidable.
+They are not limited in export/import speed, or the number of exported items. The only restriction on the number of items they can output is the 32 bit integer limit, and this is well over 2 Billion (configurable), and unavoidable.
 
 <img src="https://user-images.githubusercontent.com/17226394/166139911-5e1bdedc-5bc0-4c3a-b525-05f3aced875b.png" width="75%">
 <hr>
