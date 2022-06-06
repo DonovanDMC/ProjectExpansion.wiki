@@ -36,8 +36,9 @@ To retrieve an item, right click on the block with an empty hand. You must have 
 
 <img src="https://user-images.githubusercontent.com/17226394/172098818-abebf5c5-951d-4c33-9d36-21ac1bb96862.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172098823-670a9a6c-ca5e-41dc-8f4a-ff68dfebc22f.png" width="49.4%">
 
-Extracting items can also be automated with hoppers, pipes, or similar.
-<a href="https://user-images.githubusercontent.com/17226394/166133392-fe5f4b92-7315-4cc7-a85e-bad4e49d7fa6.png" width="75%">
+Extracting items can also be automated with hoppers, pipes, or similar. The cost of exporting fluids is calculated by dividing the bucket cost by 1000, then multiplying back up to whatever amount is being exported. This does mean that it's slightly more expensive than exporting a bucket itself would be.
+
+<img src="https://user-images.githubusercontent.com/17226394/166133392-fe5f4b92-7315-4cc7-a85e-bad4e49d7fa6.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172104569-38d36095-0cc2-4cd6-a91f-ff45a4aae84f.png" width="49.4%">
 
 ### Clearing The Export Item
 To clear the export item, right click while crouching. The current export item must be cleared before setting a new one.
