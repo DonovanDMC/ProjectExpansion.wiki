@@ -46,6 +46,7 @@ To clear the export item, right click while crouching. The current export item m
 
 ## NBT Filtering
 By default, all emc links will ignore items if they have any nbt values (enchantments, damage, etc). This filtering can be turned off by shift right clicking on the block with a Philosopher's Stone. The block will have a yellow band around it when filtering is disabled. Shift right click again to toggle the filter back on.
+
 <img src="https://user-images.githubusercontent.com/17226394/172099565-aa54cd4b-58a4-4ec0-a405-dd614df9ae5b.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172099566-11a15f28-bd46-471c-b43d-f6f021a6197d.png" width="49.4%">
 
 ## Crafting
