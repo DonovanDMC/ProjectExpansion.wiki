@@ -1,37 +1,61 @@
 ## Command List
 We have several commands to help with managing player emc and knowledge.
 
-<img src="https://user-images.githubusercontent.com/17226394/166138495-5222c0ea-4c55-4bc4-9e2a-1e929ea4e356.png" width="75%">
 
-## Set EMC
-You can set a players emc as a player, as well as from console/command blocks. A notification will be sent to the user if not disabled in the config.
+## EMC
+<img src="https://user-images.githubusercontent.com/17226394/172100611-2696056f-e7d1-448d-bcd1-afe7ba03aecb.png" width="50%">
 
-<img src="https://user-images.githubusercontent.com/17226394/166138103-c060cf5e-a513-4c38-b0b9-b7ccf67587f3.png" width="75%">
+If a player's emc is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
 
-<img src="https://user-images.githubusercontent.com/17226394/166138106-fbb16a2a-75ae-45ee-8605-d965e83d0f13.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/172101466-03f711fb-ef4d-4bb6-bd08-0148bc95dfe4.png" width="75%">
 
-## Get EMC
-<img src="https://user-images.githubusercontent.com/17226394/166138339-22d34d12-bad4-418a-938f-93efb6653b26.png" width="75%">
-
-## Add EMC
+### Add EMC
 This will add the given value to the player's emc.
 
-<img src="https://user-images.githubusercontent.com/17226394/166138451-8dc3704a-af31-4536-88cc-161c8495b9f0.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/172100672-570e8a46-f09d-4a9f-b397-7cb5bc1529cb.png" width="75%">
 
-## Remove EMC
+### Get EMC
+This will show the player's emc.
+
+<img src="https://user-images.githubusercontent.com/17226394/172100775-a48192aa-39ca-40fe-8a2c-15c8d0bb1cd9.png" width="75%">
+
+### Remove EMC
 This will remove the given value from the player's emc.
 
-<img src="https://user-images.githubusercontent.com/17226394/166138478-9497d936-9e99-4596-b2c2-6d96e2580b3b.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/172101061-a1c1d723-0d79-4637-bdee-182c31139b86.png" width="75%">
 
-## Learn Knowledge
-Any item with an emc value can be added to a player's knowledge via this.
+### Set EMC
+This will set their emc to the provided value.
 
-<img src="https://user-images.githubusercontent.com/17226394/166138533-7996ae64-86c1-4df4-8bab-0c19cdf3e813.png" width="75%">
-<img src="https://user-images.githubusercontent.com/17226394/166138559-fdce2071-6de7-47ff-b46f-0070e4a0e037.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/172101089-b12dd535-5d5b-4935-838d-e86e8e6032dd.png" width="75%">
 
+### Test EMC
+This will test if the provided value could be removed from emc. This can be used for command blocks/secoreboards and things.
 
-## Clear Knowledge
+<img src="https://user-images.githubusercontent.com/17226394/172102954-f211402b-985c-4029-9bc0-a31648db181d.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172102948-6c6588ec-90e7-4aa1-9fa5-2c0644dbf0f8.png" width="49.4%">
+
+## Knowledge 
+If a player's emc is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
+
+<img src="https://user-images.githubusercontent.com/17226394/172101466-03f711fb-ef4d-4bb6-bd08-0148bc95dfe4.png" width="75%">
+
+### Clear Knowledge
 This will remove all of the player's knowledge entries.
 
-<img src="https://user-images.githubusercontent.com/17226394/166138543-e78e44cf-b01b-4bcf-9a3a-12e75e654777.png" width="75%">
-<img src="https://user-images.githubusercontent.com/17226394/166138570-34dd6c48-ba4a-44d6-b6bc-3d11bc7cd5f1.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/172103259-4150942d-f8a4-4d37-807f-be9cbefd1e7e.png" width="75%">
+
+### Learn Knowledge
+Any item with an emc value can be added to a player's knowledge via this.
+
+<img src="https://user-images.githubusercontent.com/17226394/172103292-edc8ff6e-cbb6-46c8-ad69-cafe632d075f.png" width="75%">
+
+### Test Knowledge
+This will test if the player has the provided item learned. This can be used for command blocks/secoreboards and things.
+
+<img src="https://user-images.githubusercontent.com/17226394/172102810-46579462-1ec1-4560-9797-37b61bc7c121.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172102804-d6d76b5c-124b-45b0-af0e-ebd5efa40c26.png" width="49.4%">
+
+### Unlearn Knowledge
+Any knowledge can be removed with this.
+
+<img src="https://user-images.githubusercontent.com/17226394/172102325-04371e65-7bba-4011-bf3e-5ae9295c2e37.png" width="75%">
+
