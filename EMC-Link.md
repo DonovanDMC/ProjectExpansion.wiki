@@ -1,4 +1,4 @@
-A very useful block. These can be used to import both emc & items, and export items.
+A very useful block. These can be used to import both emc & items, and export items & fluids.
 
 <img src="https://user-images.githubusercontent.com/17226394/166133017-e551a816-ee8b-46e4-916b-0d8c2dd6c84d.png" width="75%">
 <hr>
@@ -20,22 +20,33 @@ To import items, simply push the items into the block via hoppers, pipes, or sim
 To export items, it's a bit more complicated.
 
 ### Setting The Export Item
-To set the export item, click on the block with the item. This item must have an emc value. NBT is currently ignored, plans for a filter and such are being discussed ([#38](https://github.com/DonovanDMC/ProjectExpansion/issues/38)).
+To set the export item, click on the block with the item. This item must have an emc value. Any NBT values will be striped off. See [NBT Filtering](#nbt-filtering) for more info.
 
-<img src="https://user-images.githubusercontent.com/17226394/166133369-618e5dce-1a18-4841-8909-0f3e0012a528.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/172098796-4740998d-c096-483b-81fc-bcbacac1a3ff.png" width="75%">
+
+### Fluids
+Setting the exported fluid is done via setting the export item as a bucket of whatever fluid you want to export. If the fluid does not have a bucket, or the bucket does not have an emc value, it cannot be used.
+<details>
+<summary>Technical Info</summary>
+Technically, the item doesn't need to be a "bucket" per se, it just needs to extend the <code>BucketItem</code> class.
+</details>
 
 ### Retrieving The Export Item
 To retrieve an item, right click on the block with an empty hand. You must have the emc value of the item to retrieve any items.
 
-<img src="https://user-images.githubusercontent.com/17226394/166133267-11314ef4-9c92-439b-b804-c650d3b4380a.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166133247-7213c3db-d96d-4366-8df2-eead8f9131bf.png" width="49.4%">
+<img src="https://user-images.githubusercontent.com/17226394/172098818-abebf5c5-951d-4c33-9d36-21ac1bb96862.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172098823-670a9a6c-ca5e-41dc-8f4a-ff68dfebc22f.png" width="49.4%">
 
 Extracting items can also be automated with hoppers, pipes, or similar.
 <a href="https://user-images.githubusercontent.com/17226394/166133392-fe5f4b92-7315-4cc7-a85e-bad4e49d7fa6.png" width="75%">
 
 ### Clearing The Export Item
 To clear the export item, right click while crouching. The current export item must be cleared before setting a new one.
-<img src="https://user-images.githubusercontent.com/17226394/166133420-6f9c8c9a-274f-4ef8-aa6d-59e2ceb2b6ef.png" width="75%">
+<img src="https://user-images.githubusercontent.com/17226394/172098893-0bc6fdec-669c-4064-a4e1-7ef59161b513.png" width="75%">
 <hr>
+
+## NBT Filtering
+By default, all emc links will ignore items if they have any nbt values (enchantments, damage, etc). This filtering can be turned off by shift right clicking on the block with a Philosopher's Stone. The block will have a yellow band around it when filtering is disabled. Shift right click again to toggle the filter back on.
+<img src="https://user-images.githubusercontent.com/17226394/172099565-aa54cd4b-58a4-4ec0-a405-dd614df9ae5b.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172099566-11a15f28-bd46-471c-b43d-f6f021a6197d.png" width="49.4%">
 
 ## Crafting
 Each different tier has a different limitation for emc/items. Apart from the first and last ones, the recipe for each is the previous tier + the [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter) of the next tier, and the last one substitutes any [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter) for a [final star shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star-shard).
