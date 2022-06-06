@@ -35,6 +35,8 @@ This will test if the provided value could be removed from emc. This can be used
 <img src="https://user-images.githubusercontent.com/17226394/172102954-f211402b-985c-4029-9bc0-a31648db181d.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172102948-6c6588ec-90e7-4aa1-9fa5-2c0644dbf0f8.png" width="49.4%">
 
 ## Knowledge 
+<img src="https://user-images.githubusercontent.com/17226394/172103488-7cc1aa4e-a517-4ac0-93e2-e4f0837a9d50.png" width="50%">
+
 If a player's emc is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
 
 <img src="https://user-images.githubusercontent.com/17226394/172101466-03f711fb-ef4d-4bb6-bd08-0148bc95dfe4.png" width="75%">
