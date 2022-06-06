@@ -15,7 +15,7 @@ They are not limited in export/import speed, or the number of exported items. Th
 ## NBT Filtering
 By default, transmutation interfaces will ignore items if they have any nbt values (enchantments, damage, etc). This filtering can be turned off by shift right clicking on the block with a Philosopher's Stone. The block will have a blue center when filtering is disabled. Shift right click again to toggle the filter back on.
 
-<img src="(https://user-images.githubusercontent.com/17226394/172099847-4ac47a82-6923-4014-b400-b8158bbc4a97.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172099860-998205c4-cdb9-4c7d-b1a2-a3ee6ff17671.png" width="49.4%">
+<img src="https://user-images.githubusercontent.com/17226394/172099847-4ac47a82-6923-4014-b400-b8158bbc4a97.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172099860-998205c4-cdb9-4c7d-b1a2-a3ee6ff17671.png" width="49.4%">
 
 <hr>
 
