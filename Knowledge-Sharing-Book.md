@@ -6,9 +6,9 @@ To store your knowledge in a book, hold shift (crouch) and right click. You shou
 <img src="https://user-images.githubusercontent.com/17226394/175171500-403d06a1-6e63-4065-83b6-9e61fd166b87.png" width="75%">
 
 ## Gaining Knowledge
-To gain the knowledge from a book, simply hold it and right click. Upon gaining knowledge, a particle resembling the book and an item breaking sound will play. If you didn't gain any knowledge, a fizzle sound will play.
+To gain the knowledge from a book, simply hold it and right click. Upon gaining knowledge, a particle resembling the book and an item breaking sound will play. The first 100 items you've learned will be listed in chat. If you didn't gain any knowledge, a fizzle sound will play.
 
-<img src="https://user-images.githubusercontent.com/17226394/175172356-6291cb71-3d12-4d44-9ae2-24f6c2a4c35f.png" width="45%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/175172370-857bae7b-b143-434b-b905-a87627032b9d.png" width="45%">
+<img src="https://user-images.githubusercontent.com/17226394/175174423-07723c67-bf5e-447f-931f-b89b3d8be8bf.png" width="45%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/175172370-857bae7b-b143-434b-b905-a87627032b9d.png" width="45%">
 
 ## Crafting
 Crafting requires 6 violet [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter), 2 nether stars, and a book.
