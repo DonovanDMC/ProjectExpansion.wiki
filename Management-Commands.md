@@ -61,3 +61,5 @@ Any knowledge can be removed with this.
 
 <img src="https://user-images.githubusercontent.com/17226394/172102325-04371e65-7bba-4011-bf3e-5ae9295c2e37.png" width="75%">
 
+
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.29](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.29).</sub>
