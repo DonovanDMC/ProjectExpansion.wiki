@@ -11,3 +11,6 @@ This also works with the [emc display](https://github.com/DonovanDMC/ProjectExpa
 <img src="https://user-images.githubusercontent.com/17226394/166143910-097234fe-7c15-4dd8-b2b9-ad9a873d7b2e.png" width="80%">
 
 <img src="https://user-images.githubusercontent.com/17226394/166143922-0188ee32-9a2b-43f0-99e1-eafe7e0fb2be.png" width="80%">
+
+
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.21](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.21).</sub>
