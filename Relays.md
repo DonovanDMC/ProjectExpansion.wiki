@@ -14,3 +14,6 @@ The first 3 tiers can be converted from ProjectE's relays.
 
 <img src="https://user-images.githubusercontent.com/17226394/166142940-997bb43d-3255-4247-9388-86e6dc883e12.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142852-f6679641-ec5f-4013-aa15-3a1487d892da.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166142865-08c99070-98b6-494a-b2b9-ed843d4745ce.png" width="30%">
 <hr>
+
+
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.21](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.21).</sub>
