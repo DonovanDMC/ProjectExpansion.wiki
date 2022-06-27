@@ -32,3 +32,6 @@ Requires 8 mk16 [power flowers](https://github.com/DonovanDMC/ProjectExpansion/w
 requires 8 [Colossal Star Omega](#magnum--colossal) & a nether star.
 
 <img src="https://user-images.githubusercontent.com/17226394/166143696-91cb264d-14a7-4244-9f60-bca9540442de.png" width="75%">
+
+
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.21](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.21).</sub>
