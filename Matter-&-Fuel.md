@@ -27,3 +27,6 @@ Crafting requires 4 pieces from the previous tier (aeternalis fuel from ProjectE
 #### Blocks
 Crafting requires 9 pieces of the same tier.
 <img src="https://user-images.githubusercontent.com/17226394/166141607-3f48f9fb-9417-4837-8712-82c87f5730c8.png" width="75%">
+
+
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.21](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.21).</sub>
