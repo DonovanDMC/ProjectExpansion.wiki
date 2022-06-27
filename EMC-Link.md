@@ -55,3 +55,7 @@ By default, all emc links will ignore items if they have any nbt values (enchant
 Each different tier has a different limitation for emc/items. Apart from the first and last ones, the recipe for each is the previous tier + the [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter) of the next tier, and the last one substitutes any [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter) for a [final star shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star-shard).
 
 <img src="https://user-images.githubusercontent.com/17226394/166139093-69eee385-4782-44b4-8fff-db7c20b671a9.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166139126-7373a348-a1d6-416e-9dd0-913f07f8cca4.png" width="30%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166139160-8e670b8b-2ea1-436d-a39c-5261d54da432.png" width="30%">
+
+
+
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.29](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.29).</sub>
