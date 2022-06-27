@@ -10,3 +10,4 @@ The recipes for power flowers are pretty straight forward. They take an [emc lin
 <img src="https://user-images.githubusercontent.com/17226394/166138882-16c4b201-3f5b-4d5a-99cb-745eb1597f99.png" width="75%">
 
 
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.21](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.21).</sub>
