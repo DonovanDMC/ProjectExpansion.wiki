@@ -23,3 +23,6 @@ By default, transmutation interfaces will ignore items if they have any nbt valu
 There is only a single block, no tiers. This takes 4 final [emc links](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Link), 4 energy condener mk2, and a [final star shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star-shard). 
 
 <img src="https://user-images.githubusercontent.com/17226394/166191391-85fe45ae-b919-438d-8de5-1a84f5bbaa62.png" width="75%">
+
+
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.29](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.29).</sub>
