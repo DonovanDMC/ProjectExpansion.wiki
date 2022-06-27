@@ -20,3 +20,6 @@ Apart from the first and last ones, the recipe for each is the previous tier + t
 Compressed collectors are purely a crafting ingrident. They are crafted by combining 9 of any given tier. They have an enchanted glow, and cannot be placed in the world or used in any way besides crafting.
 
 <img src="https://user-images.githubusercontent.com/17226394/166142594-3ab4448f-86d3-4ce9-a141-d45cb02a057b.png" width="75%">
+
+
+<sub>Screenshots and testing were done in 1.16.5 with [1.0.21](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.21).</sub>
