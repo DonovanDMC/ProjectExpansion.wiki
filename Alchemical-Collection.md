@@ -10,8 +10,7 @@ For instance, when mining a diamond. Instead of the normal diamond dropping, you
 
 ## Toggling 
 Alchemical collection can be toggled on/off via ProjectE's extra function keybind. By default, this is `C`. A tooltip will show if alchemical collections is enabled or disabled.
-<img src="https://user-images.githubusercontent.com/17226394/214836575-0a669b80-23cf-4a2b-9be0-9a1b85264993.png" width="45%">
-<img src="https://user-images.githubusercontent.com/17226394/214836613-dd736776-9e66-468e-97ee-8669f5ff08ab.png" width="45%">
+<img src="https://user-images.githubusercontent.com/17226394/214836575-0a669b80-23cf-4a2b-9be0-9a1b85264993.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/214836613-dd736776-9e66-468e-97ee-8669f5ff08ab.png" width="49.4%">
 
 Note: the check/cross may be incorrect in some versions. This is only a visual issue.
 
