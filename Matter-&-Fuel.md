@@ -11,18 +11,22 @@ Crafting requires both 3 pieces of [matter](https://github.com/DonovanDMC/Projec
 <hr>
 
 ## Fuel
-We've also got various tiers of fuel, all mainly used for crafting. They do have a burn time, but this is currently slated to change within the next update, so don't rely on it. The original fuels from ProjectE are also used in some recipes.
+We've also got various tiers of fuel, all mainly used for crafting. They do have a burn time, but it is the same across the board. The original fuels from ProjectE are also used in some  recipes.
 
 <img src="https://user-images.githubusercontent.com/17226394/166140905-b3fb54fb-957d-46fb-85db-c882461a4a08.png" width="45%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166141315-0c739908-13a8-4375-8e09-6fdc5ee0392e.png" width="45%">
 
-Each also has their block variant, these aren't used for much and may be removed soon.
+Each also has their block variant, these aren't used for much.
 <img src="https://user-images.githubusercontent.com/17226394/166141509-397a40a0-71ff-47a9-861e-a55c45da1f5d.png" width="75%">
 
 ### Crafting Fuel
 #### Items
-Crafting requires 4 pieces from the previous tier (aeternalis fuel from ProjectE for magenta).
+Crafting requires 4 pieces from the previous tier (aeternalis fuel from ProjectE for magenta) and a philospher's stone*.
 
-<img src="https://user-images.githubusercontent.com/17226394/166141557-e7193ce0-d5b7-40d7-84b2-d7c68fa894b3.png" width="45%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166141561-cf281940-e542-41b1-96a6-80943f4298fe.png" width="45%">
+<sub>\* The crafting recipes were changed in [[1.16.5/1.0.37]](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.37), [[1.18.2/1.0.17]](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.18.2-1.0.17) [[1.19.2/1.0.5]](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.19.2-1.0.5). Upgrading magenta and higher now requires a philosopher's stone. Aeternalis -> Magenta will be fixed in the future.</sub>
+
+<img src="https://user-images.githubusercontent.com/17226394/214840837-4d715d16-fcb2-454f-8a8f-06a011faebf2.png" width="45%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/214840818-52a82b4f-a708-4f4a-a6cd-8e3efffdd512.png" width="45%">
+
+<sub>Screenshots and testing were done in 1.19.2 with [1.0.5](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.19.2-1.0.5).</sub>
 
 #### Blocks
 Crafting requires 9 pieces of the same tier.
