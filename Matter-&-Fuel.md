@@ -5,7 +5,7 @@ We have various types of our own matter, which can be used in crafting recipes t
 
 Each also has their own block.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/c3c920c7-c318-4b3f-8f44-cbe4333bf224" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/4c8ee164-dc78-4b64-8455-beac74e48ffb" width="75%">
 
 
 ### Crafting Matter
@@ -16,9 +16,9 @@ Crafting requires both 3 pieces of [matter](https://github.com/DonovanDMC/Projec
 <img src="https://user-images.githubusercontent.com/17226394/166140580-f25fd761-c627-4363-9da0-399addefd7e3.png" width="45%">
 
 #### Blocks
-Crating the blocks takes 9 of the same tier of matter.
+Crating the blocks takes 4 of the same tier of matter.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/93faa95a-b432-4d6f-99f3-bb51d64e6ab5" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/c3c920c7-c318-4b3f-8f44-cbe4333bf224" width="75%">
 
 <hr>
 
