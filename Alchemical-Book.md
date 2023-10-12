@@ -48,3 +48,5 @@ The Arcane Alchemical Book combines everything, saving locations on players, acr
 Crafting the Arcane Alchemical Book requires 4 [Final Star Shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#magnum--colossal-star-crating), 4 [Final Star](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#magnum--colossal-star-crating), and an Advanced Alchemical Book.
 
 <img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/4418f806-85e4-45c3-89a5-dd355940e3d1" width="75%">
+
+<sub>Screenshots and testing were done in 1.19.2 with [1.0.10](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.19.2-1.0.10).</sub>
