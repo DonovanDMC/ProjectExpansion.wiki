@@ -3,7 +3,7 @@ We have several commands to help with managing player emc and knowledge.
 
 
 ## EMC
-<img src="https://user-images.githubusercontent.com/17226394/172100611-2696056f-e7d1-448d-bcd1-afe7ba03aecb.png" width="50%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/ba82fdaa-6762-4d6d-a330-4f1667c4b3ee" width="50%">
 
 If a player's emc is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
 
@@ -12,54 +12,94 @@ If a player's emc is modified by another player, console, or command blocks, a n
 ### Add EMC
 This will add the given value to the player's emc.
 
-<img src="https://user-images.githubusercontent.com/17226394/172100672-570e8a46-f09d-4a9f-b397-7cb5bc1529cb.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/288c4431-a628-4300-a2a4-2c6b92eda1ca" width="75%">
 
 ### Get EMC
 This will show the player's emc.
 
-<img src="https://user-images.githubusercontent.com/17226394/172100775-a48192aa-39ca-40fe-8a2c-15c8d0bb1cd9.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/7f7f9cb0-1d9c-4fb0-bd05-4eeb23303247" width="75%">
 
 ### Remove EMC
 This will remove the given value from the player's emc.
 
-<img src="https://user-images.githubusercontent.com/17226394/172101061-a1c1d723-0d79-4637-bdee-182c31139b86.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/fffca017-2724-4484-9023-2e34d870aa49" width="75%">
 
 ### Set EMC
 This will set their emc to the provided value.
 
-<img src="https://user-images.githubusercontent.com/17226394/172101089-b12dd535-5d5b-4935-838d-e86e8e6032dd.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/4bb1f039-a097-4209-bcca-9775fac040a1" width="75%">
 
 ### Test EMC
 This will test if the provided value could be removed from emc. This can be used for command blocks/secoreboards and things.
 
-<img src="https://user-images.githubusercontent.com/17226394/172102954-f211402b-985c-4029-9bc0-a31648db181d.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172102948-6c6588ec-90e7-4aa1-9fa5-2c0644dbf0f8.png" width="49.4%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/5ed3ab84-48cf-44bf-987c-4d94ce0137d4" width="49.4%">&nbsp;<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/0270262a-3413-4a5b-86d5-12265c0bdcc0" width="49.4%">
 
-## Knowledge 
-<img src="https://user-images.githubusercontent.com/17226394/172103488-7cc1aa4e-a517-4ac0-93e2-e4f0837a9d50.png" width="50%">
+## Knowledge `
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/d925c038-c3ca-48e5-83a5-d2c5166356a0" width="50%">
 
-If a player's emc is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
+If a player's knowledge is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
 
 <img src="https://user-images.githubusercontent.com/17226394/172101466-03f711fb-ef4d-4bb6-bd08-0148bc95dfe4.png" width="75%">
 
 ### Clear Knowledge
 This will remove all of the player's knowledge entries.
 
-<img src="https://user-images.githubusercontent.com/17226394/172103259-4150942d-f8a4-4d37-807f-be9cbefd1e7e.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/92825ecf-a7dd-47ee-bf6c-4a3427d8082c" width="75%">
 
 ### Learn Knowledge
 Any item with an emc value can be added to a player's knowledge via this.
 
-<img src="https://user-images.githubusercontent.com/17226394/172103292-edc8ff6e-cbb6-46c8-ad69-cafe632d075f.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/c74ed1b2-7c9b-4fb0-a512-64f5cc63a5e2" width="75%">
 
 ### Test Knowledge
 This will test if the player has the provided item learned. This can be used for command blocks/secoreboards and things.
 
-<img src="https://user-images.githubusercontent.com/17226394/172102810-46579462-1ec1-4560-9797-37b61bc7c121.png" width="49.4%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/172102804-d6d76b5c-124b-45b0-af0e-ebd5efa40c26.png" width="49.4%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/7e592171-dfca-4b0c-856c-9794b96a5bb0" width="49.4%">&nbsp;<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/9133eee2-5cde-407e-a2a7-97b264e7ef40" width="49.4%">
 
 ### Unlearn Knowledge
 Any knowledge can be removed with this.
 
-<img src="https://user-images.githubusercontent.com/17226394/172102325-04371e65-7bba-4011-bf3e-5ae9295c2e37.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/d5fe497e-dedf-40b6-a873-6127e499ac5f" width="75%">
 
+## Book
 
-<sub>Screenshots and testing were done in 1.16.5 with [1.0.29](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.29).</sub>
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/ef087a05-f645-4bb8-82e0-d9e304959689" width="75%">
+
+These commands can be used to manage held [Alchemical Books](github.com/DonovanDMC/ProjectExpansion/wiki/Alchemical-Book), or player's Alchemical Book locations. Each command accepts a `hand`, or `player` argument.
+
+If a player's book is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
+
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/662cfba5-1fdb-4880-b01a-d1c0297de97a" width="75%">
+
+### Add Location
+
+A location can be added to any player, or a held book via coordinates, dimension, and a provided name.
+
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/c67c593f-0d12-442b-bcca-c4457dadcfb9" width="75%">
+
+### Clear Locations
+
+Removes all locations present in a book or player.
+
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/5daedb18-ca48-4b6a-b757-fb8de9e6e87f" width="75%">
+
+### Dump Locations
+
+Outputs the locations contained in a book or player in a format that can be provided to a developer. Click the text to copy it.
+
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/5823d5a1-6249-440a-b048-7733959b0a9b" width="75%">
+
+### List Locations
+
+Outputs a list of the locations contained in a book or player. Click on the coordinates and dimension (if not in the same dimension) to go there.
+
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/e7ad70be-f37d-4b6c-a158-fdc295dcbbcf" width="75%">
+
+### Remove Location
+
+Removes a location by name from a book or player. The location will be output in a format similar to the list command, just in case removal was accidental.
+
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/64e79d2b-d2c7-47a0-9a92-e9846ec035e4" width="75%">
+
+<sub>Screenshots and testing were done in 1.19.2 with [1.0.10](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.19.2-1.0.10).</sub>
+
