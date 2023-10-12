@@ -5,7 +5,7 @@ We have various types of our own matter, which can be used in crafting recipes t
 
 Each also has their own block.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/4c8ee164-dc78-4b64-8455-beac74e48ffb" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/c3c920c7-c318-4b3f-8f44-cbe4333bf224" width="75%">
 
 
 ### Crafting Matter
@@ -40,4 +40,4 @@ Crafting requires 4 pieces from the previous tier (aeternalis fuel from ProjectE
 Crafting requires 9 pieces of the same tier.
 <img src="https://user-images.githubusercontent.com/17226394/166141607-3f48f9fb-9417-4837-8712-82c87f5730c8.png" width="75%">
 
-<sub>Screenshots and testing were done in 1.19.2 with [1.0.9](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.19.2-1.0.9).</sub></sub>
+<sub>Screenshots and testing were done in 1.19.2 with [1.0.10](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.19.2-1.0.10).</sub></sub>
