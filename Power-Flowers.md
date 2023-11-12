@@ -1,4 +1,4 @@
-These passively generate emc, once every second. This can be changed to any amount of ticks between 1 and 200 (20 ticks per second, 20 default). To help combat lag, power flower generation is further bundled up and dispatched to ProjectE in bursts, as having too many active at one time could previously crash the game. This may cause a slight (50-150ms, 1-3 ticks) delay in processing, which will be virtually unnoticeable.
+These passively generate emc, once every second. This goes directly into your emc, and cannot be transferred into adjacent blocks. This can be changed to any amount of ticks between 1 and 200 (20 ticks per second, 20 default). To help combat lag, power flower generation is further bundled up and dispatched to ProjectE in bursts, as having too many active at one time could previously crash the game. This may cause a slight (50-150ms, 1-3 ticks) delay in processing, which will be virtually unnoticeable.
 <img src="https://user-images.githubusercontent.com/17226394/166138801-9bb8a9c8-d29e-422e-ab33-2b6a6d4f0195.png" width="75%">
 <hr>
 
