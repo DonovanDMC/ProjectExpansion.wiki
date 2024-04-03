@@ -1,15 +1,29 @@
 The power of the sun in your hands.
-![image](https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/5ceab196-9010-4796-ab86-1f9c9b65ea04)
+
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/5ceab196-9010-4796-ab86-1f9c9b65ea04" width="75%">
+<hr>
 
 The single-handedly most expensive block in this mod. Rivaled only by the [Arcane Alchemical Book](https://github.com/DonovanDMC/ProjectExpansion/wiki/Alchemical-Book#arcane) in the items category.
-![image](https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/00a972aa-9901-4a91-832e-19d961fb53c1)
 
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/00a972aa-9901-4a91-832e-19d961fb53c1" width="75%">
+<hr>
+
+## Usage
 This block can be placed above collectors/below power flowers to multiply their output by 10 times.
+<hr>
 
+## Crafting
+Crafted with 4 [final stars](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star), 4 [final star shards](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star-shard), and a [yellow matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter).
+
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/1b41fd0c-8c78-43a8-a917-2990db948426" width="30%">
+<hr>
+
+
+## Effects 
 Make sure to not look at it for too long..
 
 <details>
-<summary>Effect Spoilers</summary>
+<summary>Spoilers</summary>
 
 Standing on this block will inflict 6 hearts of damage each second.
 Looking at it will inflict 4 hearts of damage every 3/4 a second, in addition to:
