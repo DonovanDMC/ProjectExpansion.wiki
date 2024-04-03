@@ -4,15 +4,15 @@ An expansion upon ProjectE's Klien stars, Magnum & Colossal.
 <hr>
 
 ## Final Star
-Currently unused, planned to be a future crafting ingredient. The final star is by far the most expensive item in the mod.
+An ingredient used in crafting things like the [Arcane Alchemical Book](https://github.com/DonovanDMC/ProjectExpansion/wiki/Alchemical-Book#arcane) and the [Compact Sun](https://github.com/DonovanDMC/ProjectExpansion/wiki/Compact-Sun)
 
-<img src="https://user-images.githubusercontent.com/17226394/166143609-fe16b914-586f-4736-b9cf-6205c21a3ca1.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/653ba4c1-3393-424d-8630-ff4cbc95d7ba" width="75%">
 <hr>
 
 ### Final Star Shard
 Required to get most mk16 blocks
 
-<img src="https://user-images.githubusercontent.com/17226394/166143596-f71d2364-5e36-4a3b-a1d8-3cf169d12245.png" width="75%">
+<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/2850dc6a-5b81-44a6-9e74-426fc1f8eeff" width="75%">
 <hr>
 
 ## Crafting
