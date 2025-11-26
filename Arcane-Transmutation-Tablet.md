@@ -1,3 +1,5 @@
+## This item currently only exists in 1.21.1 version 1.0.4 and higher.
+
 The arcane transmutation tablet is an upgraded version of the standard transmutation tablet, it comes with a crafting grid which pulls items from your transmutation inventory.
 
 <img width="1031" height="921" alt="image" src="https://github.com/user-attachments/assets/e81706c5-f883-48c9-bff7-d55dce168b77" width="75%">
