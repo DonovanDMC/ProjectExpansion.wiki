@@ -1,23 +1,25 @@
 The power of the sun in your hands.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/5ceab196-9010-4796-ab86-1f9c9b65ea04" width="75%">
+<img alt="The Compact Sun placed in the world" src="images/Compact-Sun/block.png" width="75%" />
 <hr>
 
 The single-handedly most expensive block in this mod. Rivaled only by the [Arcane Alchemical Book](https://github.com/DonovanDMC/ProjectExpansion/wiki/Alchemical-Book#arcane) in the items category.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/00a972aa-9901-4a91-832e-19d961fb53c1" width="75%">
+<img alt="Compact Sun tooltip: &quot;The power of the sun in a single block.&quot; worth 2.71 Quintillion EMC" src="images/Compact-Sun/tooltip.png" width="714" />
 <hr>
 
 ## Usage
 This block can be placed above collectors/below power flowers to multiply their output by 10 times.
 <hr>
 
+## Advancements
+<img alt="The power of the sun in your hands, and Blinded By The Light" src="images/Compact-Sun/advancements.png" width="436" />
+
 ## Crafting
 Crafted with 4 [final stars](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star), 4 [final star shards](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star-shard), and a [yellow matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter).
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/1b41fd0c-8c78-43a8-a917-2990db948426" width="30%">
+<img alt="Compact Sun recipe: yellow matter surrounded by final stars and final star shards" src="images/Compact-Sun/recipe.png" width="244" />
 <hr>
-
 
 ## Effects 
 Make sure to not look at it for too long..
@@ -45,6 +47,3 @@ Holding the block in your inventory will apply slowness 4, with any of ProjectE'
 
 Modpack developers can add armors to this list (for all holding, looking, and walking) through the `projectexpansion:sun_exposure_protection` item tag. Each piece in the tag gives 25% Sun Exposure Protection, an attribute other mods can also add to, and 100% protects fully.
 </details>
-
-
-<sub>Screenshots and testing were done in 1.20.1 with [1.1.0](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.20.1-1.1.0).</sub>

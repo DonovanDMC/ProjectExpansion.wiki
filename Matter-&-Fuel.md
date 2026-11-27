@@ -1,43 +1,53 @@
 ## Matter
 We have various types of our own matter, which can be used in crafting recipes to tier up your existing [collectors](https://github.com/DonovanDMC/ProjectExpansion/wiki/Collectors), [relays](https://github.com/DonovanDMC/ProjectExpansion/wiki/Relays), etc. The original matters from ProjectE are also used in some recipes.
 
-<img src="https://user-images.githubusercontent.com/17226394/166140890-27198e87-b186-431b-a8c5-271cbd1a6b24.png" width="45%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166140459-f178f5df-28b9-4245-82ca-bb595d8784a3.png" width="45%">
+<img alt="ProjectE's dark and red matter in item frames" src="images/Matter-and-Fuel/projecte-matter.png" width="384" />&nbsp;<img alt="Every tier of Project Expansion's matter in item frames" src="images/Matter-and-Fuel/matter-tiers.png" width="366" />
 
 Each also has their own block.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/4c8ee164-dc78-4b64-8455-beac74e48ffb" width="75%">
+<img alt="Every matter block placed together" src="images/Matter-and-Fuel/matter-blocks.png" width="400" />
 
+
+### Advancements
+<details><summary>An advancement for each matter and its block</summary>
+
+<img alt="An advancement for each matter, magenta to fading, beside one for its block" src="images/Matter-and-Fuel/matter-advancements.png" width="648" />
+</details>
 
 ### Crafting Matter
 #### Items
 Crafting requires both 3 pieces of [matter](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#matter) of the previous tier (red matter from ProjectE for magenta), and 6 [fuel](https://github.com/DonovanDMC/ProjectExpansion/wiki/Matter-&-Fuel#fuel) of the previous tier (aeternalis fuel from ProjectE for magenta).
 
-<img src="https://user-images.githubusercontent.com/17226394/166140571-8a860668-e605-4200-bb91-20a9ac2aa12a.png" width="45%">&nbsp;
-<img src="https://user-images.githubusercontent.com/17226394/166140580-f25fd761-c627-4363-9da0-399addefd7e3.png" width="45%">
+<img alt="Magenta matter recipes, from red matter and aeternalis fuel" src="images/Matter-and-Fuel/magenta-matter-recipes.png" width="244" />&nbsp;
+<img alt="Pink matter recipes, from magenta matter and magenta fuel" src="images/Matter-and-Fuel/pink-matter-recipes.png" width="244" />
 
 #### Blocks
 Crating the blocks takes 4 of the same tier of matter.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/c3c920c7-c318-4b3f-8f44-cbe4333bf224" width="75%">
+<img alt="Four magenta matter crafted into a magenta matter block" src="images/Matter-and-Fuel/matter-block-recipe.png" width="244" />
 
 <hr>
 
 ## Fuel
 We've also got various tiers of fuel, all mainly used for crafting. They do have a burn time, but it is the same across the board. The original fuels from ProjectE are also used in some  recipes.
 
-<img src="https://user-images.githubusercontent.com/17226394/166140905-b3fb54fb-957d-46fb-85db-c882461a4a08.png" width="45%">&nbsp;<img src="https://user-images.githubusercontent.com/17226394/166141315-0c739908-13a8-4375-8e09-6fdc5ee0392e.png" width="45%">
+<img alt="ProjectE's fuels in item frames" src="images/Matter-and-Fuel/projecte-fuel.png" width="400" />&nbsp;<img alt="Every tier of Project Expansion's fuel in item frames" src="images/Matter-and-Fuel/fuel-tiers.png" width="366" />
 
 Each also has their block variant, these aren't used for much.
-<img src="https://user-images.githubusercontent.com/17226394/166141509-397a40a0-71ff-47a9-861e-a55c45da1f5d.png" width="75%">
+<img alt="Every fuel block placed together" src="images/Matter-and-Fuel/fuel-blocks.png" width="400" />
+
+### Advancements
+<details><summary>An advancement for each fuel and its block</summary>
+
+<img alt="An advancement for each fuel, magenta to white, beside one for its block" src="images/Matter-and-Fuel/fuel-advancements.png" width="648" />
+</details>
 
 ### Crafting Fuel
 #### Items
 Crafting requires 4 pieces from the previous tier (aeternalis fuel from ProjectE for magenta) and a philospher's stone*.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/089c1f20-340e-490f-84c1-87a98055f75a" width="45%">&nbsp;<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/47d3fdaf-ac0d-4489-8a94-a3c036b2d1a9" width="45%">
+<img alt="Magenta fuel recipe: four aeternalis fuel and a philosopher's stone" src="images/Matter-and-Fuel/magenta-fuel-recipe.png" width="244" />&nbsp;<img alt="Pink fuel recipe: four magenta fuel and a philosopher's stone" src="images/Matter-and-Fuel/pink-fuel-recipe.png" width="244" />
 
 #### Blocks
 Crafting requires 9 pieces of the same tier.
-<img src="https://user-images.githubusercontent.com/17226394/166141607-3f48f9fb-9417-4837-8712-82c87f5730c8.png" width="75%">
-
-<sub>Screenshots and testing were done in 1.19.2 with [1.0.10](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.19.2-1.0.10).</sub></sub>
+<img alt="Nine magenta fuel crafted into a magenta fuel block" src="images/Matter-and-Fuel/fuel-block-recipe.png" width="244" />

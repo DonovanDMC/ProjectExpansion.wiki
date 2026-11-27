@@ -1,39 +1,39 @@
 An expansion upon ProjectE's Klien stars, Magnum, Colossal, and Gargantuan.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/5f6b30b4-7adc-41fe-a7df-e51733a0f1b5" width="75%">
+<img alt="Every tier of magnum, colossal and gargantuan star, in rows by size from ein to omega" src="images/Stars/all-stars.png" width="232" />
 <hr>
 
 
 ## Final Star
 An ingredient used in crafting things like the [Arcane Alchemical Book](https://github.com/DonovanDMC/ProjectExpansion/wiki/Alchemical-Book#arcane) and the [Compact Sun](https://github.com/DonovanDMC/ProjectExpansion/wiki/Compact-Sun)
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/653ba4c1-3393-424d-8630-ff4cbc95d7ba" width="75%">
+<img alt="Final Star tooltip: Crafting ingredient, worth 676.12 Quadrillion EMC" src="images/Stars/final-star-tooltip.png" width="450" />
 <hr>
 
 ### Final Star Shard
 Required to get most mk16 blocks
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/2850dc6a-5b81-44a6-9e74-426fc1f8eeff" width="75%">
+<img alt="Final Star Shard tooltip: Crafting ingredient, worth 3.37 Quadrillion EMC" src="images/Stars/final-star-shard-tooltip.png" width="450" />
 <hr>
+
+## Advancements
+<img alt="Even bigger EMC batteries??, Why do you even need this much EMC?, You've played this game too much, and the Final Star goal" src="images/Stars/advancements.png" width="450" />
 
 ## Crafting
 ### Magnum & Colossal Star Crating
 Each tier up requires 4 of the previous tier. These are an easy way to share emc, and the Colossal Star Omega is used in some crafting recipes.
 
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/92e09280-bacc-4892-8ec3-095da1f25718" width="45%">&nbsp;<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/3f484f0f-c742-4fcd-95de-eb7ad20a3f78" width="45%">
+<img alt="Four Klein Star Omegas crafted into a Magnum Star Ein" src="images/Stars/magnum-star-recipe.png" width="244" />&nbsp;<img alt="Four Magnum Star Omegas crafted into a Colossal Star Ein" src="images/Stars/colossal-star-recipe.png" width="244" />
 <hr>
 
 ### Final Star Crafting
 Requires 8 mk16 [power flowers](https://github.com/DonovanDMC/ProjectExpansion/wiki/Power-Flowers) & a dragon egg.
 
-<img src="https://user-images.githubusercontent.com/17226394/166143683-19346e10-23a9-4385-8ebe-f41cb5a1fb28.png" width="75%">
+<img alt="Final Star recipe: a dragon egg surrounded by final power flowers" src="images/Stars/final-star-recipe.png" width="244" />
 <hr>
 
 ### Final Star Shard Crafting
 requires 8 [Colossal Star Omega](#magnum--colossal) & a nether star.
 
-<img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/6b13de65-5ac3-434e-ac1f-9a6ae1d3f3ff" width="75%">
-
-
-<sub>Screenshots and testing were done in 1.20.1 with [1.1.0](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.20.1-1.1.0).</sub>
+<img alt="Final Star Shard recipe: a nether star surrounded by colossal star omegas" src="images/Stars/final-star-shard-recipe.png" width="244" />

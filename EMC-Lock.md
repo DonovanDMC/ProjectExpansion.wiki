@@ -3,8 +3,8 @@ Items can be EMC Locked to stop them being turned into emc by accident, like a s
 ## Locking
 With any menu open, hold the Toggle EMC Lock key (left alt by default, under ProjectE in the controls) and click an item in your inventory. Do it again to unlock it. Only items with an emc value can be locked, and locked items say "EMC Locked" on their tooltip.
 
-<img width="271" height="174" alt="Screenshot_20261126_201810" src="https://github.com/user-attachments/assets/b11c6d0b-cc70-40da-9ab7-3eed99c128eb" width="45%">
-<img width="865" height="68" alt="Screenshot_20261126_201547" src="https://github.com/user-attachments/assets/2795a8ab-ddba-4ab6-8be4-27db7e941f32" width="45%">
+<img alt="A spruce log's tooltip showing &quot;EMC Locked&quot;" src="images/EMC-Lock/locked-tooltip.png" width="132" />
+<img alt="The Toggle EMC Lock (Hold + Click) key in the controls menu, set to Left Alt" src="images/EMC-Lock/keybind.png" width="45%" />
 
 ## What It Stops
 A locked item can't be:
@@ -14,5 +14,3 @@ A locked item can't be:
 * Turned into emc by the [Arcane Transmutation Tablet](https://github.com/DonovanDMC/ProjectExpansion/wiki/Arcane-Transmutation-Tablet), or pulled into its crafting grid
 
 Locked items still work everywhere else, like in crafting.
-
-<!-- SCREENSHOT FOOTER: <sub>Screenshots and testing were done in MINECRAFT_VERSION with [MOD_VERSION](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/MINECRAFT_VERSION-MOD_VERSION).</sub> -->
