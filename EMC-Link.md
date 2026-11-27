@@ -5,13 +5,15 @@ A very useful block. These can be used to import both emc & items, and export it
 
 ## Importing EMC
 
-To import emc, simply place a block that generates emc nearby. All 6 sides work. (shown: [Collectors](https://github.com/DonovanDMC/ProjectExpansion/wiki/Collectors))
+To import emc, simply place a block that generates emc nearby, or connect an [EMC Pipe](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Pipes). All 6 sides work. (shown: [Collectors](https://github.com/DonovanDMC/ProjectExpansion/wiki/Collectors))
+
+EMC Links only take emc in, it goes straight to the owner, so pipes can't extract from them.
 
 <img src="https://user-images.githubusercontent.com/17226394/166133106-32d3a0e9-55c8-41bc-9030-dd784f41374c.png" width="75%">
 <hr>
 
 ## Importing Items
-To import items, simply push the items into the block via hoppers, pipes, or similar.
+To import items, simply push the items into the block via hoppers, pipes, or similar. Items with an [EMC Lock](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Lock) are refused.
 
 <img src="https://user-images.githubusercontent.com/17226394/166133122-7412494e-8f40-4527-86f8-57d6dbbff0f1.png" width="75%">
 <hr>

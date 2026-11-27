@@ -1,5 +1,5 @@
 ## Command List
-We have several commands to help with managing player emc and knowledge.
+We have several commands to help with managing player emc and knowledge. Every command is under `/projectexpansion`, which can be shortened to `/pex` or `/px`.
 
 
 ## EMC
@@ -65,7 +65,7 @@ Any knowledge can be removed with this.
 
 <img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/ef087a05-f645-4bb8-82e0-d9e304959689" width="75%">
 
-These commands can be used to manage held [Alchemical Books](github.com/DonovanDMC/ProjectExpansion/wiki/Alchemical-Book), or player's Alchemical Book locations. Each command accepts a `hand`, or `player` argument.
+These commands can be used to manage held [Alchemical Books](https://github.com/DonovanDMC/ProjectExpansion/wiki/Alchemical-Book), or player's Alchemical Book locations. Each command accepts a `hand`, or `player` argument.
 
 If a player's book is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
 
@@ -101,5 +101,37 @@ Removes a location by name from a book or player. The location will be output in
 
 <img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/64e79d2b-d2c7-47a0-9a92-e9846ec035e4" width="75%">
 
+### Reindex Locations
+
+Renumbers the locations in a book or player so they're in order with no gaps, without changing their names or positions.
+
+<img width="907" height="183" alt="Screenshot_20261126_205847" src="https://github.com/user-attachments/assets/a1a17324-68e1-466f-b1a0-c63501455c3e" width="75%">
+
 <sub>Screenshots and testing were done in 1.19.2 with [1.0.10](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.19.2-1.0.10).</sub>
 
+## Other Commands
+
+### Reload EMC
+`/pex reloademc` reloads every emc value without restarting, like after changing ProjectE's custom emc values. This is experimental, and can be turned off with the `enableReloadEMCCommand` server config option. Requires op.
+
+<img width="1012" height="289" alt="Screenshot_20261126_205944" src="https://github.com/user-attachments/assets/cbaa767f-6288-48cc-813f-238b52fa4b30" width="75%">
+
+ProjectE's `/projecte setemc`, `removeemc` and `resetemc` normally need a restart or this command to apply. Turning on the `reloadEMCAfterCommands` server config option reloads right after them instead.
+
+### Set Owner
+`/pex setowner <pos> <player>` changes who owns a block, like an [EMC Link](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Link) or [power flower](https://github.com/DonovanDMC/ProjectExpansion/wiki/Power-Flowers). Requires op.
+
+<img width="1080" height="656" alt="Screenshot_20261126_210040" src="https://github.com/user-attachments/assets/9141f989-196b-4914-80c6-ba3a7a96cb1a" width="75%">
+
+### Dump Fuel Map
+`/pex dumpfuelmap` lists every fuel in ProjectE's fuel chain, with its emc and how much more each step costs.
+
+<img width="1006" height="686" alt="Screenshot_20261126_210206" src="https://github.com/user-attachments/assets/c665a9c5-8f8a-4106-8e29-160e42bc87e7" width="75%">
+
+### EMC Display
+`/pex emcdisplay` opens the editor for moving the [emc display](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Display).
+
+### Wiki
+`/pex wiki` links this wiki.
+
+<!-- SCREENSHOT FOOTER: a line for the screenshots of the Other Commands section, like <sub>Screenshots and testing were done in MINECRAFT_VERSION with [MOD_VERSION](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/MINECRAFT_VERSION-MOD_VERSION).</sub> -->

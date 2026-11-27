@@ -4,6 +4,8 @@ This is an enchantment that can be applied to pickaxes, axes, and shovels. When 
 
 For instance, when mining a diamond. Instead of the normal diamond dropping, you get 8192 emc instead of a diamond. This will also learn the item, as well as still dropping the experience.
 
+Drops that carry more than ProjectE keeps track of, like a filled shulker box or an [EMC Storage](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Storage) holding emc, drop normally so what they hold isn't lost. Anything inside a block, like a chest's items, drops normally too.
+
 <img src="https://user-images.githubusercontent.com/17226394/172518176-283092df-a572-4cf1-a363-14058ba4069d.png" width="75%">
 
 <sub>Screenshots and testing were done in 1.16.5 with [1.0.30](https://github.com/DonovanDMC/ProjectExpansion/releases/tag/1.16.5-1.0.30).</sub>

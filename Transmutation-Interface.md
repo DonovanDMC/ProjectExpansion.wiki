@@ -1,6 +1,6 @@
 The transmutation interface can enable your terminal from various storage mods (like AE2) to take advantage of your learned items. It can also import items from this system to keep it nice and tidy.
 
-Simply connect it to your system with whatever your mod uses (a storage bus for AE2) and watch it work.
+Simply connect it to your system with whatever your mod uses (a storage bus for AE2) and watch it work. Items with an [EMC Lock](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Lock) are refused, so they stay in your system.
 
 <img src="https://user-images.githubusercontent.com/17226394/166139910-335f6a7c-e646-4666-bf27-834d70117562.png" width="75%">
 <hr>

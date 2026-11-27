@@ -1,5 +1,10 @@
 These items can be used to save teleportation locations, which can later be returned to via emc. The higher tiers work across dimensions, and eventually have no cost.
 
+## Cost
+Teleporting costs emc for every block between you and the location, depending on the book's tier. It's free in creative.
+
+Teleporting to another dimension (Master book) measures the distance like a portal would, so a block in the Nether counts as 8 in the Overworld. On top of that it costs a set amount for changing dimension, 10,000 emc by default, which can be changed with the `alchemicalBookDimensionCost` server config option. Arcane books are still free.
+
 ## Basic
 
 The Basic Alchemical Book can be used to teleport to locations within the same dimension for a cost of 1000 EMC per block.
@@ -45,7 +50,7 @@ The Arcane Alchemical Book combines everything, saving locations on players, acr
 
 ### Crafting
 
-Crafting the Arcane Alchemical Book requires 4 [Final Star Shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#magnum--colossal-star-crating), 4 [Final Star](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#magnum--colossal-star-crating), and an Advanced Alchemical Book.
+Crafting the Arcane Alchemical Book requires 4 [Final Star Shard](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star-shard), 4 [Final Star](https://github.com/DonovanDMC/ProjectExpansion/wiki/Stars#final-star), and a Master Alchemical Book.
 
 <img src="https://github.com/DonovanDMC/ProjectExpansion/assets/17226394/4418f806-85e4-45c3-89a5-dd355940e3d1" width="75%">
 

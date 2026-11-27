@@ -31,7 +31,7 @@ Looking at it will inflict 4 hearts of damage every 3/4 a second, in addition to
 * applying darkness (1.19+) / blindness (1.18) for 2.5 seconds
 * granting the hidden "Blinded By The Light" advancement
 
-ProjectE's armors (Dark/Red/Gem) will protect from sun exposure, removing 2 + (2 * pieces) from the fire timer.
+ProjectE's armors (Dark/Red/Gem), and AllTheModium's armors if it's installed, will protect from sun exposure, removing 2 + (2 * pieces) from the fire timer.
 * 0 pieces = 10 seconds
 * 1 piece = 6 seconds
 * 2 pieces = 4 seconds
@@ -43,7 +43,7 @@ Boots specifically will prevent damage from walking on the block
 
 Holding the block in your inventory will apply slowness 4, with any of ProjectE's armors reducing the level by 1, with a full set negating it entirely.
 
-Modpack developers can add armors to this list (for all holding, looking, and walking) through the "projectexpansion:items/sun_exposure_protection" tag
+Modpack developers can add armors to this list (for all holding, looking, and walking) through the `projectexpansion:sun_exposure_protection` item tag. Each piece in the tag gives 25% Sun Exposure Protection, an attribute other mods can also add to, and 100% protects fully.
 </details>
 
 
