@@ -1,4 +1,5 @@
 EMC Pipes move emc between anything that stores it, like [collectors](https://github.com/DonovanDMC/ProjectExpansion/wiki/Collectors), [relays](https://github.com/DonovanDMC/ProjectExpansion/wiki/Relays), [EMC Storage](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Storage), [power flowers](https://github.com/DonovanDMC/ProjectExpansion/wiki/Power-Flowers), condensers, [EMC Links](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Link) and the [EMC Refinery](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Refinery).
+
 <img alt="An EMC Pipe running from a collector to a Condenser MK3" src="images/EMC-Pipes/pipe-network.png" width="388" />
 <hr>
 
