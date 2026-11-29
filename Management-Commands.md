@@ -35,7 +35,7 @@ This will test if the provided value could be removed from emc. This can be used
 <img alt="/pex emc test passing: &quot;You do have enough emc to remove 50.&quot;" src="images/Management-Commands/emc-test-pass.png" width="45%" />&nbsp;<img alt="/pex emc test failing: &quot;You do not have enough emc to remove 100&quot;" src="images/Management-Commands/emc-test-fail.png" width="45%" />
 
 ## Knowledge `
-<img alt="The /pex knowledge subcommands: clear, learn, test and unlearn" src="images/Management-Commands/knowledge-subcommands.png" width="50%" />
+<img alt="The /pex knowledge subcommands: clear, learn, recheckadvancements, test and unlearn" src="images/Management-Commands/knowledge-subcommands.png" width="50%" />
 
 If a player's knowledge is modified by another player, console, or command blocks, a notification will be sent if not disabled in the config.
 
@@ -50,6 +50,11 @@ This will remove all of the player's knowledge entries.
 Any item with an emc value can be added to a player's knowledge via this.
 
 <img alt="/pex knowledge learn, learning stone" src="images/Management-Commands/knowledge-learn.png" width="75%" />
+
+### Recheck Advancements
+`/pex knowledge recheckadvancements [player]` gives any advancements for having an item that the player has learned, like items crafted in the [Arcane Transmutation Tablet](https://github.com/DonovanDMC/ProjectExpansion/wiki/Arcane-Transmutation-Tablet), which didn't count before. Without a player it rechecks your own. Requires op.
+
+<img alt="/pex knowledge recheckadvancements: &quot;Rechecked 3 learned items, which completed 2 advancements.&quot;" src="images/Management-Commands/knowledge-recheck-advancements.png" width="75%" />
 
 ### Test Knowledge
 This will test if the player has the provided item learned. This can be used for command blocks/secoreboards and things.
