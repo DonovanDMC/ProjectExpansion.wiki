@@ -1,4 +1,5 @@
 Ianthium is an ore used to make [EMC Pipes](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Pipes), [EMC Storage](https://github.com/DonovanDMC/ProjectExpansion/wiki/EMC-Storage) and wrenches.
+
 <img alt="Ianthium ore, deepslate Ianthium ore, raw Ianthium, a raw Ianthium block, an Ianthium ingot, nugget and block" src="images/Ianthium/items.png" width="805" />
 <hr>
 

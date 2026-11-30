@@ -1,4 +1,5 @@
 EMC Storage holds emc, like a Klein Star in block form. It keeps what it holds when it's broken, and when it's crafted into the next tier.
+
 <img alt="All five tiers of EMC Storage placed in a row" src="images/EMC-Storage/all-tiers.png" width="400" />
 <hr>
 

@@ -34,6 +34,7 @@ We've also got various tiers of fuel, all mainly used for crafting. They do have
 <img alt="ProjectE's fuels in item frames" src="images/Matter-and-Fuel/projecte-fuel.png" width="400" />&nbsp;<img alt="Every tier of Project Expansion's fuel in item frames" src="images/Matter-and-Fuel/fuel-tiers.png" width="366" />
 
 Each also has their block variant, these aren't used for much.
+
 <img alt="Every fuel block placed together" src="images/Matter-and-Fuel/fuel-blocks.png" width="400" />
 
 ### Advancements
@@ -50,4 +51,5 @@ Crafting requires 4 pieces from the previous tier (aeternalis fuel from ProjectE
 
 #### Blocks
 Crafting requires 9 pieces of the same tier.
+
 <img alt="Nine magenta fuel crafted into a magenta fuel block" src="images/Matter-and-Fuel/fuel-block-recipe.png" width="244" />

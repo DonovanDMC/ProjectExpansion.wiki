@@ -1,4 +1,5 @@
 The EMC Refinery refines materials with emc, like [Ianthium](https://github.com/DonovanDMC/ProjectExpansion/wiki/Ianthium).
+
 <img alt="The EMC Refinery lit up while refining, with a collector beside it" src="images/EMC-Refinery/block.png" width="400" />
 <hr>
 

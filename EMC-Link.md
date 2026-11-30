@@ -44,6 +44,7 @@ Extracting items can also be automated with hoppers, pipes, or similar. The cost
 
 ### Clearing The Export Item
 To clear the export item, right click while crouching. The current export item must be cleared before setting a new one.
+
 <img alt="Clearing an EMC Link's export item: &quot;Export item has been cleared.&quot;" src="images/EMC-Link/clearing-export-item.png" width="75%" />
 <hr>
 
