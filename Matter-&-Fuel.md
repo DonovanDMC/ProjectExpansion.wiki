@@ -39,7 +39,7 @@ Each also has their block variant, these aren't used for much.
 ### Advancements
 <details><summary>An advancement for each fuel and its block</summary>
 
-<img alt="An advancement for each fuel, magenta to white, beside one for its block" src="images/Matter-and-Fuel/fuel-advancements.png" width="648" />
+<img alt="An advancement for each fuel, magenta to fading, beside one for its block" src="images/Matter-and-Fuel/fuel-advancements.png" width="648" />
 </details>
 
 ### Crafting Fuel
