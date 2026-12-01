@@ -119,7 +119,7 @@ Renumbers the locations in a book or player so they're in order with no gaps, wi
 ### Reload EMC
 `/pex reloademc` reloads every emc value without restarting, like after changing ProjectE's custom emc values. This is experimental, and can be turned off with the `enableReloadEMCCommand` server config option. Requires op.
 
-<img alt="/pex reloademc, with its warning and &quot;Successfully reloaded 1694 emc values&quot;" src="images/Management-Commands/reload-emc.png" width="75%" />
+<img alt="/pex reloademc, with its warning and &quot;Successfully reloaded 1696 emc values&quot;" src="images/Management-Commands/reload-emc.png" width="75%" />
 
 ProjectE's `/projecte setemc`, `removeemc` and `resetemc` normally need a restart or this command to apply. Turning on the `reloadEMCAfterCommands` server config option reloads right after them instead.
 
