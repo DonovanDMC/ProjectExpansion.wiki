@@ -8,6 +8,7 @@
 
 <a href="https://www.curseforge.com/minecraft/mc-mods/project-expansion"><img alt="CurseForge downloads" src="https://img.shields.io/curseforge/dt/579177?logo=curseforge&label=CurseForge&color=f16436" /></a>
 <a href="https://modrinth.com/mod/project-expansion"><img alt="Modrinth downloads" src="https://img.shields.io/modrinth/dt/project-expansion?logo=modrinth&label=Modrinth&color=1bd96a" /></a>
+<a href="https://github.com/DonovanDMC/ProjectExpansion/releases"><img alt="GitHub downloads" src="https://img.shields.io/github/downloads/DonovanDMC/ProjectExpansion/total?logo=github&label=GitHub&color=8957e5" /></a>
 <a href="https://github.com/DonovanDMC/ProjectExpansion/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/DonovanDMC/ProjectExpansion?logo=github&label=Release&color=8957e5" /></a>
 <a href="https://discord.gg/swxbbmmkqh"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join-5865f2?logo=discord&logoColor=white" /></a>
 
